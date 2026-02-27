@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: mr-flood-clicker-2000
+    runtime: static
+    buildCommand: echo "nothing to build"
+    staticPublishPath: .
